@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Syeda Tanzeel Fatima 👋
 
-<!--
-**syedatanzeelf-png/syedatanzeelf-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Software Engineering Student
+💻 Interested in Software Development
+🌱 Currently Learning C++, OOP, Data Structures and Databases
 
-Here are some ideas to get you started:
+## Skills
+- C++
+- Object-Oriented Programming
+- Data Structures
+- MySQL
+- Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- Online Voting Management System – C++
+- Banking Management System – Database Project
+- Disk Scheduling Simulator – Operating Systems
+- PakFind – Data Structures Project
+- MilJor – B2B Collective Procurement Platform
+
+Thanks for visiting my profile!## Hi there 👋
+
+
